@@ -1,0 +1,14 @@
+<h2>Menu Management</h2>
+
+<button (click)="addProduct()">Add Product</button>
+
+<table>
+ <tr *ngFor="let p of products">
+  <td>{{ p.name }}</td>
+  <td>{{ p.price }}</td>
+  <td>
+    <button (click)="edit(p.id)">Edit</button>
+    <button (click)="delete(p.id)">Delete</button>
+  </td>
+</tr>
+</table>

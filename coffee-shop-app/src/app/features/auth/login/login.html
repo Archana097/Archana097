@@ -1,0 +1,16 @@
+
+<div class="container">
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <h2>Login</h2>
+
+  <input formControlName="email" type="text" placeholder="Username" [(ngModel)]="loginData.username">
+  <input formControlName="password" type="password" placeholder="Password" [(ngModel)]="loginData.password">
+
+  <button (click)="login()">Login</button>
+
+  <p>
+    Not registered?
+   <a class="text click text-primary" (click)="goToRegister()">Register here</a>
+  </p>
+  </form>
+</div>

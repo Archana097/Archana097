@@ -1,0 +1,13 @@
+<div class="container">
+  <h2>Register</h2>
+
+  <input type="text" placeholder="Username" [(ngModel)]="user.username">
+  <input type="password" placeholder="Password" [(ngModel)]="user.password">
+
+  <button (click)="register()">Register</button>
+
+  <p>
+    Already have an account?
+    <a class="text-primary click" (click)="goToLogin()">Login</a>
+  </p>
+</div>

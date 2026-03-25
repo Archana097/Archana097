@@ -1,0 +1,29 @@
+<div class="container mt-4">
+  <h2>Order Management</h2>
+
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Customer</th>
+        <th>Total</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let order of orders">
+        <td>{{ order.id }}</td>
+        <td>{{ order.customerName }}</td>
+        <td>{{ order.totalAmount }}</td>
+
+        <td>
+          <select #status (change)="updateStatus(order.id, status.value)">
+  <option value="Pending">Pending</option>
+  <option value="Completed">Completed</option>
+</select>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
